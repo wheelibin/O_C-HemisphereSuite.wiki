@@ -1,3 +1,6 @@
+Melody is an app for creating randomly generated, dynamic, and expressive melodies.
+
+
 ### Input/output assignment
 
 | I/O  | Function |

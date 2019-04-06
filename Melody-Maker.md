@@ -3,30 +3,24 @@
 | I/O  | Function |
 | ------------- | ------------- |
 | Dig 1| Gate LFSR clock (Gate Source=LFSR), or simply a gate (Gate Source=Dig1)|
-| Dig 2| Assignable|
-| Dig 3| Assignable|
-| Dig 4| Assignable|
-| CV 1| Assignable|
-| CV 2| Assignable|
-| CV 3| Assignable|
-| CV 4| Assignable|
+| Dig 2 / Dig 3 / Dig 4| Assignable|
+| CV 1 / CV 2 / CV 3 / CV 4| Assignable|
 | Out A| Melody Pitch CV|
 | Out B| Bass Pitch CV|
-| Out C| Assignable|
-| Out D| Assignable|
+| Out C / Out D| Assignable|
 
 ### Settings
 
 | Setting Name  | Info |
 | ------------- | ------------- |
-| Root          | Root note for the quantized scale/chord |
-| Scale         | The scale to  |
-| Gt Reg Len    | |
-| CV Reg Len | |
-| Gate Prob | |
-| CV Prob | |
-| CV Range | |
-| Octave | |
+| Root          | Root note for scale/chord |
+| Scale         | Current scale  |
+| Gt Reg Len    | The length of the gate LFSR (Shift Register)|
+| CV Reg Len |The length of the pitch CV LFSR (Shift Register) |
+| Gate Prob | Probability (0-100) of the gate LFSR changing at the next clock |
+| CV Prob | Probability (0-100) of the pitch CV LFSR changing at the next clock|
+| CV Range | Pitch CV Range for the melody  |
+| Octave | Octave of the melody |
 | Gt Unlock | |
 | Gt Prb Mod | |
 | CV Unlock | |

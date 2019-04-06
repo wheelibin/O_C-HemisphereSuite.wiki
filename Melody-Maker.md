@@ -1,22 +1,12 @@
-### Controls
+### Inputs / Outputs
 
 *Digital Inputs*
 
-| Input  | Usage |
+| Input / Output  | Usage |
 | ------------- | ------------- |
 | Dig 1| Gate LFSR clock (Gate Source=LFSR), or simply a gate (Gate Source=Dig1)|
-| Dig 2/3/4| Assignable|
-
-*CV Inputs*
-
-| Input  | Usage |
-| ------------- | ------------- |
-| CV 1/2/3/4| Assignable|
-
-*Outputs*
-
-| Output  | Usage |
-| ------------- | ------------- |
+| Dig 2 / 3 / 4| Assignable|
+| CV 1 / 2 / 3 / 4| Assignable|
 | Out A| Melody Pitch CV|
 | Out B| Bass Pitch CV|
 | Out C/D| Assignable|

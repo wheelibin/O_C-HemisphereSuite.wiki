@@ -1,5 +1,13 @@
 Melody is an app for creating randomly generated, dynamic, and expressive melodies.
 
+### Controls
+
+| Control | Function |
+| ------  | -------- |
+| Left Enc Move | Setting select |
+| Right Enc Move | Change selected setting value |
+| Right Enc Push | Lock Gate and CV Probs (when relevant setting selected)
+| Up / Down | Change melody octave
 
 ### Input/output assignment
 

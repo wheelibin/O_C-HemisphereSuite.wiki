@@ -7,13 +7,13 @@
 | Dig 1| Gate LFSR clock (Gate Source=LFSR), or simply a gate (Gate Source=Dig1)|
 | Dig 2/3/4| Assignable|
 
-****CV Inputs
+*CV Inputs*
 
 | Input  | Usage |
 | ------------- | ------------- |
 | CV 1/2/3/4| Assignable|
 
-****Outputs
+*Outputs*
 
 | Output  | Usage |
 | ------------- | ------------- |

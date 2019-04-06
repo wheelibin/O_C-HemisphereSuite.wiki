@@ -1,6 +1,6 @@
 ## Controls
 
-### Digital Inputs
+****Digital Inputs
 | Input  | Usage |
 | ------------- | ------------- |
 | Dig 1| Gate LFSR clock (Gate Source=LFSR), or simply a gate (Gate Source=Dig1)|

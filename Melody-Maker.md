@@ -1,6 +1,6 @@
 ### Controls
 
-****Digital Inputs
+*Digital Inputs*
 
 | Input  | Usage |
 | ------------- | ------------- |
